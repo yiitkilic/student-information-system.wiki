@@ -1,0 +1,1 @@
+This Wiki contains the Student Information System project documentation.
